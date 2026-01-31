@@ -6,16 +6,16 @@ import bodyParser from "body-parser";
 import cors from "cors";
 import helmet from "helmet";
 import morgan from "morgan";
-import authMiddleware from "./middleware/authMiddleware";
- import propertyRoutes from "./routes/propertyroutes";
+import authMiddleware from "./middleware/authMiddleware.js";
+ import propertyRoutes from "./routes/propertyroutes.js";
 
 console.log("Starting server... 1");
 
 /* ROUTES */
-import tenantRoutes from "./routes/tenantRoutes";
-import managerRoutes from "./routes/managerRoutes";
-import leasRoutes from "./routes/leaseRoutes";
-import applicationRoutes from "./routes/applicationRoutes";
+import tenantRoutes from "./routes/tenantRoutes.js";
+import managerRoutes from "./routes/managerRoutes.js";
+import leasRoutes from "./routes/leaseRoutes.js";
+import applicationRoutes from "./routes/applicationRoutes.js";
 console.log("Starting server... 2");
 
 /* CONFIG */

@@ -3,9 +3,9 @@ import {
   getProperties,
   getProperty,
   createProperty,
-} from "../controllers/propertyControllers";
+} from "../controllers/propertyControllers.js";
 import multer from "multer";
-import authMiddleware from "../middleware/authMiddleware";
+import authMiddleware from "../middleware/authMiddleware.js";
 
 
 const storage = multer.memoryStorage();

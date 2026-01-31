@@ -6,7 +6,7 @@ import {
   getCurrentResidences,
   addFavoriteProperty,
   removeFavoriteProperty,
-} from "../controllers/tenantControllers";
+} from "../controllers/tenantControllers.js";
 
 const router = express.Router();
 

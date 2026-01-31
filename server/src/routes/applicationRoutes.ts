@@ -3,8 +3,8 @@ import {
   createApplication,
   listApplications,
   updateApplicationStatus,
-} from "../controllers/applicationControllers";
-import authMiddleware from "../middleware/authMiddleware";
+} from "../controllers/applicationControllers.js";
+import authMiddleware from "../middleware/authMiddleware.js";
 
 const router = express.Router();
 

@@ -1,7 +1,7 @@
 import express from "express";
 
-import authMiddleware from "../middleware/authMiddleware";
-import { getLeasePayments, getLeases } from "../controllers/leaseControllers";
+import authMiddleware from "../middleware/authMiddleware.js";
+import { getLeasePayments, getLeases } from "../controllers/leaseControllers.js";
 
 
 const router = express.Router();
